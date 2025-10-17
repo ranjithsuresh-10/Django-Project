@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block title %}
+    <title>Add movie</title>
+    {% endblock %}
+
+{% block content %}
+ <form method="post" enctype="multipart/form-data">
+<div class="container fs-5 border border-3 border-light w-50 mx-auto p-5 text-center" style="margin-top:100px;">
+
+<div class="mb-3">
+    <h3>Add Movies</h3>
+        {% csrf_token %}
+    {{form}}
+
+  <button type="submit" class="btn btn-primary">signup</button>
+ </form>
+{% endblock %}

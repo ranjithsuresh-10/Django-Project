@@ -1,0 +1,17 @@
+<{% extends 'base.html' %}
+{% block content %}
+<div class="container border border-3 border-light shadow mx-auto p-5 text-center w-50" style="margin-top:100px;">
+  <h1>Verification</h1>
+  <form method="POST">
+    {% csrf_token %}
+    <div class="mb-3">
+      <label>Enter OTP</label>
+      <input type="text" name="o">
+    </div>
+    <div class="mb-3">
+      <input type="submit" class="btn-btn-dark btn-sm">
+    </div>
+  </form>
+
+</div>
+{% endblock %}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+{% extends 'base.html' %}
+{%load crispy_forms_tags %}
+{% block contain %}
+<div class="container">
+  <form method="post">
+
+<div class="container border border-3 border-light mx-auto p-5 text-center w-50" style="margin-top:100px;">
+<div class="mb-3">
+    <h3>FORM</h3>
+        {% csrf_token %}
+    {{ form|crispy }}
+
+  <button type="submit" class="btn btn-primary">calculate</button>
+  </form>
+       {% if result %}
+    <h1>BMR is {{result}}</h1>
+    {% endif %}
+{% endblock %}
+</body>
+</html>

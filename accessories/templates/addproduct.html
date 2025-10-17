@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="container border border-3 border-light shadow mx-auto p-5 text-center w-50" style="margin-top:100px;">
+    <h1>Add product</h1>
+    <form method="POST" enctype="multipart/form-data">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <div class="col-md-4 d-flex align-items-end">
+                <input type="submit" class="btn btn-primary w-100" value="submit">
+            </div>>
+</form>
+
+
+ </div>
+{% endblock %}

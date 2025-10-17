@@ -1,0 +1,27 @@
+
+{% extends 'base.html' %}
+{% block content %}
+<div class="container border border-3 border-light shadow mx-auto p-5 text-center w-50" style="margin-top:100px;">
+
+    <h2>View Details</h2>
+    <div class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="{{details.image.url}}" height="100%" width="100%" class="img-fluid rounded-start" alt="...">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h5 class="card-title">{{details.title}}</h5>
+        <h5 class="card-title">{{details.description}}</h5>
+         <h5 class="card-title">{{details.language}}</h5>
+         <h5 class="card-title">{{details.year}}</h5>
+         <h5 class="card-title">{{details.director}}</h5>
+        <a href="{% url 'app1:update' details.id %}" class="btn btn-primary">Update</a>
+          <a href="{% url 'app1:deleted' details.id %}" class="btn btn-danger">Delete</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+{% endblock %}

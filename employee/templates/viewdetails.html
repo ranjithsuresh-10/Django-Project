@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container w-50 p-5 mt-5 fs-6 bg-light text-center">
+<h2>VIEW EMPLOYEE DETAILS</h2>
+
+
+<table class="table table-Border">
+
+        <tr>
+            <th>Image</th>
+            <th>Employee id</th>
+            <th>Employee name</th>
+            <th>Email</th>
+            <th>Phone Number</th>
+            <th>Designation</th>
+            <th>Salary</th>
+        </tr>
+    {% for i in employee %}
+        <tr>
+            <td><img src="{{i.image.url}}" height="100px" width="100px"></td>
+            <td>{{i.emp_id}}</td>
+            <td>{{i.emp_name}}</td>
+            <td>{{i.email}}</td>
+            <td>{{i.phone_number}}</td>
+            <td>{{i.designation}}</td>
+            <td>{{i.salary}}</td>
+
+        </tr>
+    {% endfor %}
+</table>
+
+</div>
+{% endblock %}

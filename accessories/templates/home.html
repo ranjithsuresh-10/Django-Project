@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="container border border-3 border-light shadow mx-auto p-5 text-center w-50" style="margin-top:100px;">
+    <h1>Home Page</h1>
+</div>
+    <div class="row container border-light shadow mx-auto p-5 text-center">
+        {% for i in pro %}
+        <div class="col-4 mb-5">
+            <div class="card h-100">
+                <img src="{{ i.image.url }}" class="card-img-top mx-auto" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title" style="color:black">{{ i.title }}</h5>
+                    <p class="card-text">{{ i.price }}</p>
+                    <a href="{% url 'product:details' i.id%}" class="btn btn-outline-primary mt-2 me-2 px-3 py-3">Details</a>
+      </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+
+{% endblock %}
+
